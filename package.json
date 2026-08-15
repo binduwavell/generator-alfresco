@@ -65,6 +65,7 @@
     "ncu": "ncu",
     "ncu:upgrade": "ncu -u",
     "precommit": "eslint generators test",
+    "pretest": "node -e \"if (!process.env.JAVA_HOME) { console.error('Error: JAVA_HOME is not set. Please set the JAVA_HOME environment variable to the directory of your JDK installation and re-run the tests.'); process.exit(1); }\"",
     "test": "mocha --reporter spec test",
     "test:one": "mocha --reporter spec",
     "test:watch": "mocha --reporter spec --watch test",
